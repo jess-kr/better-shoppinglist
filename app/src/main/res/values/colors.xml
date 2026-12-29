@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="sage_green">#8EA190</color>
+    <color name = "light_brown">#A97847</color>
+    <color name="dark_brown">#573131</color>
+    <color name="bg_beige">#FFF3D9</color>
+    <color name="green">#41a44c</color>
+    <color name="red">#9B4444</color>
+</resources>
